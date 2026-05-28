@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer ambient soundwaves / ripple rings -->
+    <path
+        android:strokeWidth="1.5"
+        android:strokeColor="#1F00F2FE"
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-38,0a38,38 0,1 1,76 0a38,38 0,1 1,-76 0" />
+
+    <path
+        android:strokeWidth="1.5"
+        android:strokeColor="#15FF007F"
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0" />
+
+    <!-- Left note head circle -->
+    <path
+        android:pathData="M31,64c0,-4.4 3.6,-8 8,-8s8,3.6 8,8s-3.6,8,-8,8s-8,-3.6,-8,-8z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="31"
+                android:startY="56"
+                android:endX="47"
+                android:endY="72"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FF007F" />
+                <item android:offset="1.0" android:color="#7F00FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Right note head circle -->
+    <path
+        android:pathData="M55,57c0,-4.4 3.6,-8 8,-8s8,3.6 8,8s-3.6,8,-8,8s-8,-3.6,-8,-8z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="55"
+                android:startY="49"
+                android:endX="71"
+                android:endY="65"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#00F2FE" />
+                <item android:offset="1.0" android:color="#0072FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Left Note Stem -->
+    <path
+        android:pathData="M45,32l0,32"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeColor="#FF007F" />
+
+    <!-- Right Note Stem -->
+    <path
+        android:pathData="M69,25l0,32"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeColor="#00F2FE" />
+
+    <!-- Dual connecting bar flag beam -->
+    <path
+        android:pathData="M45,34 L69,27"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeColor="#00F2FE" />
+
+    <path
+        android:pathData="M45,42 L69,35"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeColor="#FF007F" />
+</vector>

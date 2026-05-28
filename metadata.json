@@ -1,0 +1,6 @@
+{
+  "name": "Aria Music",
+  "description": "Premium fluid music streaming application with glassmorphism, animated backdrop blobs, dual light/dark themes, active-tracking scrubber, and Supabase integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
